@@ -1,0 +1,6 @@
+lambdaFn/node_modules
+Terraform/.terraform
+Terraform/terraform.tfstate
+Terraform/terraform.tfstate.backup
+Terraform/.terraform.lock.hcl
+.DS_Store
